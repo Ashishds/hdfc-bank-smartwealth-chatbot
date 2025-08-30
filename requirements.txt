@@ -1,0 +1,14 @@
+transformers>=4.35.0
+accelerate
+bitsandbytes
+peft
+datasets
+sentence-transformers
+faiss-cpu
+gradio
+pypdf
+huggingface_hub
+torch
+pandas
+emoji
+numpy
